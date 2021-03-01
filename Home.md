@@ -1,13 +1,12 @@
 We plan to have a combined ASDF/WISHI hackathon, with work items such as:
 
-- [validate SDF1.1](https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-03.html), move tools and models up to SDF1.1]
+- [validate SDF1.1](https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-03.html), move tools and models up to SDF1.1
 - continue work on the "semantic proxy” 
    (connect OMA and OCF clients/servers guided by common SDF)
 - continue development of the "mapping file" concept for:
    - ecosystem specific mapping files
-      — [1] for an example that defines representation 
-        (data model level) data types, as well as assigns IDs 
-        (see also [2] for a worked example for the latter)
+       * [See this example](https://github.com/one-data-model/exploratory/blob/master/strawman-examples/ZCL/zcl.smf.json) that defines representation (data model level) data types, as well as assigns IDs 
+        (see [here](https://github.com/t2trg/mapping-files/blob/main/ipso-mapping.json) for worked example for the latter)
    - instance specific mapping files
       - protocol parameters (IP address etc.)
       - non-technical instance information (physical context, purpose)
@@ -19,7 +18,7 @@ We plan to have a combined ASDF/WISHI hackathon, with work items such as:
 - What clarifications we can derive for the processing model:
    - how do "cross-links" work, external references using the namespace
 
-Note that we are planning to hold a WISHI meeting in the hackathon week before IETF110, on Tuesday 1500Z [3].  This may serve as a convenient mid-hackathon sync point even for those people who don’t have implementations to work on.
+Note that we are planning to hold a WISHI meeting in the hackathon week before IETF110, on [Tuesday 1500Z](https://www.timeanddate.com/worldclock/fixedtime.html?msg=WISHI+Meeting&iso=20210302T15&p1=%3A&ah=1).  This may serve as a convenient mid-hackathon sync point even for those people who don’t have implementations to work on.
 
 Please let us know if you'd like to refine/add to the above subjects.
 
