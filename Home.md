@@ -1,5 +1,3 @@
-Next week is the IETF110 hackathon week.
-
 We plan to have a combined ASDF/WISHI hackathon, with work items such as:
 
 - [validate SDF1.1](https://www.ietf.org/archive/id/draft-ietf-asdf-sdf-03.html), move tools and models up to SDF1.1]
