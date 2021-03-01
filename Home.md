@@ -16,6 +16,8 @@ We plan to have a combined ASDF/WISHI hackathon, with work items such as:
       How do they come into force for a specific environment/instance?
 - "convert" between WoT TD and SDF, further developing 
    instance-specific mapping files
+- What clarifications we can derive for the processing model:
+   - how do "cross-links" work, external references using the namespace
 
 Note that we are planning to hold a WISHI meeting in the hackathon week before IETF110, on Tuesday 1500Z [3].  This may serve as a convenient mid-hackathon sync point even for those people who don’t have implementations to work on.
 
@@ -27,7 +29,7 @@ Mon 1500Z https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Summar
 
 Tue 1600Z https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Summary+Meeting&iso=20210302T16&p1=%3A&ah=1 (following WISHI)
 
-Wed 1600Z https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Summary+Meeting&iso=20210303T16&p1=%3A&ah=1 (following IoTDIR)
+Wed 1630Z https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Summary+Meeting&iso=20210303T16&p1=%3A&ah=1 (following IoTDIR)
 
 Thu 1500Z or 1600Z https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Summary+Meeting&iso=20210304T16&p1=%3A&ah=2
 
