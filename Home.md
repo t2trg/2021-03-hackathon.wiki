@@ -31,3 +31,5 @@ Wed 1600Z https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Summar
 
 Thu 1500Z or 1600Z https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Summary+Meeting&iso=20210304T16&p1=%3A&ah=2
 
+The coordination call, as well as the room to meet in outside the coordination calls is on WebEx at <https://ietf.webex.com/ietf/j.php?MTID=mf4710457edaaea979d3ecb08930fa4d2> \[renews daily at ~ 1300Z]
+
